@@ -1,0 +1,12 @@
+# Ignore downloaded Hugging Face models and quantized weights
+models/
+
+# Ignore downloaded benchmarking datasets
+data/
+
+# Ignore compiled C++ binaries and the llama.cpp engine
+llama.cpp/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
